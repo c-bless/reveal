@@ -2,7 +2,7 @@ import os
 from flask import current_app
 
 from io import BytesIO
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 
 def generate_docx(template, context):
